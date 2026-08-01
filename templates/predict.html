@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Pass/Fail Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 class="card-title">Student Pass/Fail Prediction</h2>
+
+    <form action="/prediction" method="POST">
+
+        <div class="form-group">
+            <label>Attendance (%)</label>
+            <input type="number" name="attendance" required>
+        </div>
+
+        <div class="form-group">
+            <label>Internal Marks</label>
+            <input type="number" name="internal" required>
+        </div>
+
+        <div class="form-group">
+            <label>Assignment Marks</label>
+            <input type="number" name="assignment" required>
+        </div>
+
+        <div class="form-group">
+            <label>Study Hours</label>
+            <input type="number" name="study" required>
+        </div>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
